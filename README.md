@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Archit Sharma 👋
 
-<!--
-**archhitsharma/archhitsharma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE undergraduate at Manipal University Jaipur.
+From Vidisha, India.
 
-Here are some ideas to get you started:
+I build digital experiences at the intersection
+of technology, design and creativity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+- Web development and UI/UX design
+- Data structures and programming
+- AI-assisted digital products
+- Creative technology projects
+
+## Selected Work
+
+- TIWA Infra — Corporate Website
+- Aashraya Homes — Digital Platform
+- Central Academy — Website & Digital Media
+- Client Engine — AI-assisted discovery prototype
+
+## Currently Learning
+
+C Programming · Data Structures · Python
+Web Development · Cloud Computing
+
+## Connect with me
+
+[Portfolio](https://archhitsharma.pages.dev/)
+[LinkedIn](https://www.linkedin.com/in/archhitsharma)
